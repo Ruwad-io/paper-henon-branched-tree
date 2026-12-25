@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/henon-branched-tree. This repository is kept as a read-only archive.
+
 # A branched tree model for the classical Hénon map
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
